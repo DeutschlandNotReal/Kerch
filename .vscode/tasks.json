@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "cmake --build build -- -j4"
+        },
+        {
+            "label": "run",
+            "type": "shell",
+            "command": "./build/Kerch.exe",
+            "problemMatcher": []
+        },
+        {
+            "label": "rebuild",
+            "type": "shell",
+            "command": "rm -r build; cmake -B build",
+            "problemMatcher": []
+        }
+    ]
+}
